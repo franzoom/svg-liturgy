@@ -14258,7 +14258,7 @@
         1
       ],
       "svg": "scores/conditor-alme-siderum.svg",
-      "sha256": "dd84ba1021f55b82e2378ff51340e98a11124f8c54e9f5e75e30109fa0aff115"
+      "sha256": "51bfc6781cacf0179e9111cf082740630392014a68f67ee2bb242c5a7a919016"
     },
     "verbum-supernum-prodiens": {
       "hymneChanteId": "verbum-supernum-prodiens-avent",
@@ -14270,7 +14270,7 @@
         2
       ],
       "svg": "scores/verbum-supernum-prodiens.svg",
-      "sha256": "8727c788217975cbb14a36a24b4e5217c44de1c97117b78b1a28b34b877a5c23"
+      "sha256": "4a7581e2758c87e8fe4c4a861d47f69d4fd94cffc70515f7c696ac60b2be2a2e"
     },
     "vox-clara-ecce-intonat": {
       "hymneChanteId": "vox-clara-ecce-intonat",
@@ -14282,7 +14282,7 @@
         3
       ],
       "svg": "scores/vox-clara-ecce-intonat.svg",
-      "sha256": "437d29aba60669c1c5cfccb928d05bf73c7e4234fa4c362992fb111f0b98505d"
+      "sha256": "0085f2c4d051b059a60f6a0a2085d78ce90f323900bf5beea8a80558888a14a5"
     },
     "rector-potens-verax-deus-avent": {
       "hymneChanteId": "rector-potens-verax-deus",
@@ -14294,7 +14294,7 @@
         4
       ],
       "svg": "scores/rector-potens-verax-deus-avent.svg",
-      "sha256": "a6181766545ab76294a3838fa86772532a36593b33181e17f9f4ab1218025830"
+      "sha256": "f21a2623fc4eab32efe6dc3939cfe46c825e6b92bcec65908a8c70f531178292"
     },
     "verbum-salutis-omnium": {
       "hymneChanteId": "verbum-salutis-omnium",
@@ -14307,7 +14307,7 @@
         5
       ],
       "svg": "scores/verbum-salutis-omnium.svg",
-      "sha256": "043a95cc2c5461c32e631315c60058728cd1e279fd171e00ae1561a6336b84ef"
+      "sha256": "fede4c0cfc594801d62cc60671a4cbc4cae1d5977add63a6e4e0a805f7de513f"
     },
     "veni-redemptor-gentium": {
       "hymneChanteId": "veni-redemptor-gentium",
@@ -14320,7 +14320,7 @@
         7
       ],
       "svg": "scores/veni-redemptor-gentium.svg",
-      "sha256": "ceb7439cf1abfaa0f2743f8ada39c926a8aa10748325b1d6fb9af04c5ae8f107"
+      "sha256": "dd1f18392380bc56a4015aede8bba6461583cf3a97879e403b2921d56d2f8eb7"
     },
     "christe-redemptor-omnium-noel": {
       "hymneChanteId": "christe-redemptor-omnium",
@@ -14332,7 +14332,7 @@
         9
       ],
       "svg": "scores/christe-redemptor-omnium-noel.svg",
-      "sha256": "007025e209566de93051f2b34175f9fadf330030f888b6cfe4baebd84dda2361"
+      "sha256": "0f1567f94c231fd6649da44a34720e3c2b06e156c0cee69c4f4d1942f4179495"
     },
     "candor-aeternae-noel": {
       "hymneChanteId": "candor-aeternae-deitatis-alme",
@@ -14344,7 +14344,7 @@
         11
       ],
       "svg": "scores/candor-aeternae-noel.svg",
-      "sha256": "c80e1507deaa7ebc783894c906cffc678f9ab8d8c738c4d10a8d98b5731da456"
+      "sha256": "83f1f3fe355906f3846157e85e3e30f397a29159c31306786848a982ce68a375"
     },
     "candor-aeternae-autres-jours": {
       "hymneChanteId": "candor-aeternae-deitatis-alme",
@@ -14356,7 +14356,7 @@
         12
       ],
       "svg": "scores/candor-aeternae-autres-jours.svg",
-      "sha256": "888c62c4d0f0ea1f323aa19dd118c075a1f9c7e9c4d3d71f728f95e7c039ed3c"
+      "sha256": "ba284d1d7fe312256a5611fdf5881d2c23d5cb41ac917bc51caf013977a2cd7a"
     },
     "a-solis-ortus-cardine": {
       "hymneChanteId": "a-solis-ortus-cardine",
@@ -14368,7 +14368,7 @@
         12
       ],
       "svg": "scores/a-solis-ortus-cardine.svg",
-      "sha256": "ce5d0b16dbf1ff56e6472964ad8a9449283523edfc1a122e31a46539bafac3e0"
+      "sha256": "a988752664d0f01b22155cefafdf8e89b03d8184fb0b2a25c72d34e5689bf8ba"
     },
     "o-lux-beata-caelitum": {
       "hymneChanteId": "o-lux-beata-caelitum",
@@ -14380,7 +14380,7 @@
         14
       ],
       "svg": "scores/o-lux-beata-caelitum.svg",
-      "sha256": "f23855fa8e86fe7df48be1cbb97982fbc78c4d2548db981b40845ccfc87d0c21"
+      "sha256": "14b7bf8a61eebda2cc9f80daf1fb71f5f076c31089d6e4f20ee4d5a40d7267a9"
     },
     "dulce-fit-nobis-memorare": {
       "hymneChanteId": "dulce-fit-nobis-memorare",
@@ -14392,7 +14392,7 @@
         15
       ],
       "svg": "scores/dulce-fit-nobis-memorare.svg",
-      "sha256": "173c7014ff0caecec7715f7e5fdab176daf1358a2fbbc6ee0fabcc59c2686c89"
+      "sha256": "03b9ef12c0422695f6456088805169431b78309ef454717d576c4122027c69d9"
     },
     "christe-splendor-patris": {
       "hymneChanteId": "christe-splendor-patris",
@@ -14404,7 +14404,7 @@
         16
       ],
       "svg": "scores/christe-splendor-patris.svg",
-      "sha256": "2b562cd866209d99cbb1e1043e13e3e490dc1720490691a873ab118a626a8b33"
+      "sha256": "a021811ed725886bda6b1abd027d3d085acf0d0c38dc858781fd1422babfe938"
     },
     "corde-natus-ex-parentis": {
       "hymneChanteId": "corde-natus-ex-parentis",
@@ -14416,7 +14416,7 @@
         17
       ],
       "svg": "scores/corde-natus-ex-parentis.svg",
-      "sha256": "4dfae7df968fcc711ae9d86b016d5643fabfca2e5c0e780011b89c23a137dbf6"
+      "sha256": "13a4d5142a8ac9b5bb25b6afb6d11d77b9904313c7ae1840eaa59133ae12104b"
     },
     "dicamus-laudes-domino-noel": {
       "hymneChanteId": "dicamus-laudes-domino",
@@ -14428,7 +14428,7 @@
         23
       ],
       "svg": "scores/dicamus-laudes-domino-noel.svg",
-      "sha256": "e091a3d1dece43bba4650ef3626df39add842c6b315afda1943c32d25da3e374"
+      "sha256": "4952da30dda048b13d623647fd8c6ef5a2a72cdd508815f6baf32cbea274475a"
     },
     "a-patre-unigenite": {
       "hymneChanteId": "a-patre-unigenite",
@@ -14440,7 +14440,7 @@
         23
       ],
       "svg": "scores/a-patre-unigenite.svg",
-      "sha256": "a398fe0d5e3d309e35c354adf234eb38a795690803630d88d8e3540522f86cbb"
+      "sha256": "c0c61dbc19bd41e5b44974ca646bdaee0df4688dc7eac4d9af22f577da8e3e21"
     },
     "implente-munus-debitum": {
       "hymneChanteId": "implente-munus-debitum",
@@ -14452,7 +14452,7 @@
         25
       ],
       "svg": "scores/implente-munus-debitum.svg",
-      "sha256": "375c335c400744ab447d0a30131ba00d5b0afe292e132719d25bb5aac133ef8c"
+      "sha256": "eda6c464873daa09ef609fde246a579aa49d6282c4b5be3e9cda8b2b824cf3e2"
     },
     "audi-benigne-conditor": {
       "hymneChanteId": "audi-benigne-conditor",
@@ -14464,7 +14464,7 @@
         27
       ],
       "svg": "scores/audi-benigne-conditor.svg",
-      "sha256": "81a1185efb87960ac7bf06acf39c65be435efa263b556ad4e8a1e04e3d4d931e"
+      "sha256": "d98fae9bba7c68afecd156267aa2f8c4d6f091c9143649d6b180cd0de332bfc6"
     },
     "iesu-quadragenariae": {
       "hymneChanteId": "iesu-quadragenariae",
@@ -14476,7 +14476,7 @@
         28
       ],
       "svg": "scores/iesu-quadragenariae.svg",
-      "sha256": "e3bd1f5eed4f90a45a4afd146de57d16d44f6e977ee8327e03d077fdbb902e60"
+      "sha256": "f98facd59a0e6160e7f6bfa17819cf3c5e13139311d6be226e92c9ebcc4a5b6e"
     },
     "te-lucis-ante-terminum-careme": {
       "hymneChanteId": "te-lucis-ante-terminum",
@@ -14488,7 +14488,7 @@
         29
       ],
       "svg": "scores/te-lucis-ante-terminum-careme.svg",
-      "sha256": "f0dcbabcaa43718948851247f1d4e117522fe1f1a507795c1f9b572898d31a83"
+      "sha256": "02b351d050f98c5ee549556fdf16125119fbc06e8629238e455b5aba82fad6d5"
     },
     "ex-more-docti-mystico": {
       "hymneChanteId": "ex-more-docti-mystico",
@@ -14500,7 +14500,7 @@
         30
       ],
       "svg": "scores/ex-more-docti-mystico.svg",
-      "sha256": "478a21cad9d33f5f830b297923396c39cffd987aaf1ebcafa64e52ad9b0911b4"
+      "sha256": "73a3cd9a25ffffb61401991c5b5a1b0e86a876e94055a5dd8b163cc069225d5a"
     },
     "precemur-omnes-cernui": {
       "hymneChanteId": "precemur-omnes-cernui",
@@ -14512,7 +14512,7 @@
         31
       ],
       "svg": "scores/precemur-omnes-cernui.svg",
-      "sha256": "f1dbe93cad2aa02fac76d0044fee015c7b521b115450722e67f5b2ef897e968b"
+      "sha256": "154ee337d1eda9166157ecebd89331cfd9a2ab339ddf95921539aa582467a201"
     },
     "iam-christe-sol-iustitiae": {
       "hymneChanteId": "iam-christe-sol-iustitiae",
@@ -14524,7 +14524,7 @@
         32
       ],
       "svg": "scores/iam-christe-sol-iustitiae.svg",
-      "sha256": "e4b00a3eeb89be7dd363b73445c511be624ac1e96c4b4746db4deac8943971f3"
+      "sha256": "024fa89f9d62f3f4f351d7fee5944488f99e7354caa1665aaf67e1d72fd12f66"
     },
     "dei-fide-qua-vivimus": {
       "hymneChanteId": "dei-fide-qua-vivimus",
@@ -14536,7 +14536,7 @@
         33
       ],
       "svg": "scores/dei-fide-qua-vivimus.svg",
-      "sha256": "c20e6248329f1c8b90506e784960674569a9a3310b8987674ff5fcbe0e3a6816"
+      "sha256": "b294291d8925ebd2c76bb613d5e68d0ff9fdf39702788d70db142ae4936f4a7c"
     },
     "vexilla-regis-prodeunt-semaine-sainte": {
       "hymneChanteId": "vexilla-regis-prodeunt",
@@ -14548,7 +14548,7 @@
         35
       ],
       "svg": "scores/vexilla-regis-prodeunt-semaine-sainte.svg",
-      "sha256": "104431b7cda4a133d562905033756f2bd8ba7d69df5f83636b11cbedd3ee2839"
+      "sha256": "39f805a94d34659999f1fa84aa0e768b88873b28e3a26cc52b241f417231886b"
     },
     "pange-lingua-gloriosi-proelium": {
       "hymneChanteId": "pange-lingua-gloriosi-proelium",
@@ -14560,7 +14560,7 @@
         36
       ],
       "svg": "scores/pange-lingua-gloriosi-proelium.svg",
-      "sha256": "44639c41836cc534c93ad6d51893fb305099aac8b4c0457f12f5de4320372f2d"
+      "sha256": "5cc216af3a781a787378f641d71b588445a07eec91950eb1b1ba7793b48e3bea"
     },
     "salva-redemptor-plasma-tuum": {
       "hymneChanteId": "salva-redemptor-plasma-tuum",
@@ -14572,7 +14572,7 @@
         40
       ],
       "svg": "scores/salva-redemptor-plasma-tuum.svg",
-      "sha256": "7a4a5adc9f74add8e8ba96abf9982cb0bfe6859d6d42e1a7e913b8a1ae181462"
+      "sha256": "62a4daca0c39ae012bffda42721de8347ea3c9f82695a46e5aaac2f38bc9ce7b"
     },
     "christe-caelorum-domine": {
       "hymneChanteId": "christe-caelorum-domine",
@@ -14584,7 +14584,7 @@
         42
       ],
       "svg": "scores/christe-caelorum-domine.svg",
-      "sha256": "7dc065778874eb6b6df0f36071d5e0d5a62a521b7079f2e342f9a70de65e61d0"
+      "sha256": "a7a49cffbb346c6547fc078b82c779e7ed0277e5a971f80ca71aa9346eb9ea60"
     },
     "tibi-redemptor-omnium": {
       "hymneChanteId": "tibi-redemptor-omnium",
@@ -14596,7 +14596,7 @@
         43
       ],
       "svg": "scores/tibi-redemptor-omnium.svg",
-      "sha256": "59519ae1e9792e677e458fc55a970fb4f4b54f7bd1ecdffcad770e9f2f3d38e1"
+      "sha256": "1d4c10b7243785ccc8771499a07b65b529106f33e7892dc11f09a022d3084a40"
     },
     "auctor-salutis-unice": {
       "hymneChanteId": "auctor-salutis-unice",
@@ -14608,7 +14608,7 @@
         44
       ],
       "svg": "scores/auctor-salutis-unice.svg",
-      "sha256": "066e56569380bedee34a9972c108f37dec1a2ae9b773451dbcb9570543791d08"
+      "sha256": "ca97ed728157778d319b29ea8c393a47541a0990e6caa7cf1fdc9fa999a462ee"
     },
     "ad-cenam-agni-providi": {
       "hymneChanteId": "ad-cenam-agni-providi",
@@ -14620,7 +14620,7 @@
         45
       ],
       "svg": "scores/ad-cenam-agni-providi.svg",
-      "sha256": "81a7b837f5b6849f005d6c378d3eed9be431b7ac9b2b974ab083db0e919f7ab6"
+      "sha256": "843d70bacb98ab8f276b43ef5467a494d00056176012257f8fed9f6d9d9bded4"
     },
     "o-rex-aeterne-domine": {
       "hymneChanteId": "o-rex-aeterne-domine",
@@ -14632,7 +14632,7 @@
         46
       ],
       "svg": "scores/o-rex-aeterne-domine.svg",
-      "sha256": "ef5c10cb33a8875e356cfec9f9142f99e7bf60ffe2b48be5bfc3fb39a880b24f"
+      "sha256": "dbac3dab0f84590652e176b0658df378306de612ce1da1ec7f6a840d941febb7"
     },
     "hic-est-dies-verus-dei": {
       "hymneChanteId": "hic-est-dies-verus-dei",
@@ -14644,7 +14644,7 @@
         48
       ],
       "svg": "scores/hic-est-dies-verus-dei.svg",
-      "sha256": "1656d6fd34b120380adfab3e74ee3c6612fdbb544faf62f0a06a11afae293386"
+      "sha256": "6604646eaecf268a1577c78e63341f1d04725a2816dd85cdbc29e1daa3fc4cde"
     },
     "laetare-caelum-desuper": {
       "hymneChanteId": "laetare-caelum-desuper",
@@ -14656,7 +14656,7 @@
         50
       ],
       "svg": "scores/laetare-caelum-desuper.svg",
-      "sha256": "0d78be7eb769622fcc196a2615dacfe42dfcca0793b73eea51a041c0be304f87"
+      "sha256": "cca8ad91b92330f02531d79cf6943c5a3b121f04d54e73a8123a73eba656a88a"
     },
     "aurora-lucis-rutilat": {
       "hymneChanteId": "aurora-lucis-rutilat",
@@ -14668,7 +14668,7 @@
         51
       ],
       "svg": "scores/aurora-lucis-rutilat.svg",
-      "sha256": "d93afed2eef87b37afba45c79b441cbaa4c5b5bd05ab3a1a2212a9a94d555ed4"
+      "sha256": "e2aad67047fa3e47375d0deb6d705b9fa4991116f5f7aac89a376648728f0b0d"
     },
     "chorus-novae-ierusalem": {
       "hymneChanteId": "chorus-novae-ierusalem",
@@ -14680,7 +14680,7 @@
         52
       ],
       "svg": "scores/chorus-novae-ierusalem.svg",
-      "sha256": "ed4aee6f0d463a3c9ea1dc98dcaabf7203b6b67ae379fd972aef2d3831b1878a"
+      "sha256": "cebb709a47315e15b885869f058a7eca431a4322b344d5444465907d6c77d395"
     },
     "iam-surgit-hora-tertia": {
       "hymneChanteId": "iam-surgit-hora-tertia",
@@ -14692,7 +14692,7 @@
         53
       ],
       "svg": "scores/iam-surgit-hora-tertia.svg",
-      "sha256": "0eacaf0ef017fc6cf5f913bab3518e4397d23b91d4d2da1d0a4cc8927935ec8f"
+      "sha256": "541065a748431a78b96e1092a04cc3be5a0b9af2cdcd8d9ec72e6c995e5819c9"
     },
     "iesu-nostra-redemptio": {
       "hymneChanteId": "iesu-nostra-redemptio",
@@ -14704,7 +14704,7 @@
         55
       ],
       "svg": "scores/iesu-nostra-redemptio.svg",
-      "sha256": "96b3c8ce8a916381bf5b4e5c34b25c1190e7088887cb6f179dd094c5861e0ba2"
+      "sha256": "7e98c721d946f65632b5c4c323c251dc86c6cef0cd8805dba3553ca669e98ed3"
     },
     "veni-creator-spiritus-ascension": {
       "hymneChanteId": "veni-creator-spiritus-ascension",
@@ -14716,7 +14716,7 @@
         56
       ],
       "svg": "scores/veni-creator-spiritus-ascension.svg",
-      "sha256": "e0f4e3259c5877457bd298f7bd5c95d8be356adaac32a02509fe72c12f7eb562"
+      "sha256": "f3ae672d080259b715ace48cfe255f8e98063e2fd2b4b1696dd686fa68b7f09d"
     },
     "aeterne-rex-altissime": {
       "hymneChanteId": "aeterne-rex-altissime",
@@ -14728,7 +14728,7 @@
         58
       ],
       "svg": "scores/aeterne-rex-altissime.svg",
-      "sha256": "57c3edaaf8d481428aa746060a174072a9c65fc9abfccfe6eb871c337b93548a"
+      "sha256": "94088a33cad9ac6ceb074e634a37c2336bea1d58ec124cecadfa70780be0f1b3"
     },
     "optatus-votis-omnium": {
       "hymneChanteId": "optatus-votis-omnium",
@@ -14742,7 +14742,7 @@
         60
       ],
       "svg": "scores/optatus-votis-omnium.svg",
-      "sha256": "f113a85d831794a2dc6b749caf9d2c4ef3640ee85fdd2d28e922fa5cd1edf357"
+      "sha256": "bec1d67a2b7925dbca83070ac9ae4be4b928c10a34d357dc52de4968e47db7ed"
     },
     "lux-iucunda-lux-insignis": {
       "hymneChanteId": "lux-iucunda-lux-insignis",
@@ -14773,7 +14773,7 @@
         63
       ],
       "svg": "scores/beata-nobis-gaudia.svg",
-      "sha256": "05a2373190f7cfb737896064f5db693091c86b807d02caee292cd90c20a483f2"
+      "sha256": "b180d53b6100fcc13f016da83a99468c98f9c9be27363bed1fdd60a348582dd5"
     },
     "iam-christus-astra-ascenderat": {
       "hymneChanteId": "iam-christus-astra-ascenderat",
@@ -14785,7 +14785,7 @@
         64
       ],
       "svg": "scores/iam-christus-astra-ascenderat.svg",
-      "sha256": "e438bbd7bc6dbbf995ae5c28342a31b250cbf34e5165fd189f2fb220d5406a84"
+      "sha256": "8ba3b5bf6e4740241e3395689ddb34e1eb5aaa17300c013d502aa20a5a07db36"
     },
     "immensa-et-una-trinitas": {
       "hymneChanteId": "immensa-et-una-trinitas",
@@ -14797,7 +14797,7 @@
         66
       ],
       "svg": "scores/immensa-et-una-trinitas.svg",
-      "sha256": "83cf0a0bb9665035f1ad1360b1ee63197fb9354ceabc997adc54f90b58e91c3d"
+      "sha256": "0424344fe55f397a397c05ef71b728316725315e2989ab13fc970115b0b0a535"
     },
     "te-patrem-summum": {
       "hymneChanteId": "te-patrem-summum",
@@ -14809,7 +14809,7 @@
         67
       ],
       "svg": "scores/te-patrem-summum.svg",
-      "sha256": "a61d41021609d42e1d8a0a968a5efcb563e297f7b6845c772394514633a60381"
+      "sha256": "46a30de67aaf98b146c53e70abf67f47aefad97cc44e2d16eb17dac2d2d9f7c6"
     },
     "trinitas-summo-solio-coruscans": {
       "hymneChanteId": "trinitas-summo-solio-coruscans",
@@ -14821,7 +14821,7 @@
         68
       ],
       "svg": "scores/trinitas-summo-solio-coruscans.svg",
-      "sha256": "9fdde3807d22ca56a126f6cb96e72ec9b27297cb526a65173e58592b9ffb2ef1"
+      "sha256": "28da3e921fe2b65261b66cdf538008f9c1ee4b25b1822cda88b0f5c9112ba24f"
     },
     "pange-lingua-gloriosi-corporis": {
       "hymneChanteId": "pange-lingua-gloriosi-corporis",
@@ -14833,7 +14833,7 @@
         70
       ],
       "svg": "scores/pange-lingua-gloriosi-corporis.svg",
-      "sha256": "8204cb453c3bcfa4f542431fa8870e48425e9198e0686303575fd61a499b5c97"
+      "sha256": "98fd261c384c0ddcbeee8f3d08514250d6193a12192d888a6f4a67fe92153c1b"
     },
     "sacris-sollemniis": {
       "hymneChanteId": "sacris-sollemniis",
@@ -14845,7 +14845,7 @@
         72
       ],
       "svg": "scores/sacris-sollemniis.svg",
-      "sha256": "8c42ea2175da826516cf68d56b2b1fba59c9965b0c70429c6e069934d153c14d"
+      "sha256": "d697adec898d2da55b6883fd0c5ac6334cf53c4c7c0e68f226a2d4e4ad1ecc52"
     },
     "verbum-supernum-prodiens-saint-sacrement": {
       "hymneChanteId": "verbum-supernum-prodiens-corpus-christi",
@@ -14857,7 +14857,7 @@
         73
       ],
       "svg": "scores/verbum-supernum-prodiens-saint-sacrement.svg",
-      "sha256": "b4e00da6b944ffabc14193e5a74228e0554711008e15db754f7789564c93594c"
+      "sha256": "b342fc9660057a2fa1eee4ebb78d34429c5275c30906b40eaadbdc5a8af243ba"
     },
     "auctor-beate-saeculi": {
       "hymneChanteId": "auctor-beate-saeculi",
@@ -14869,7 +14869,7 @@
         74
       ],
       "svg": "scores/auctor-beate-saeculi.svg",
-      "sha256": "ee0828afb83e3d09e4deaaed6fd2280337c4e2b6d5f0d66a84befb2005bd9f36"
+      "sha256": "8bb1261c38231c03c5ab173f067e22dc75e4d1be858783b5a6d9a4b45ad8c6f8"
     },
     "iesu-auctor-clementiae": {
       "hymneChanteId": "iesu-auctor-clementiae",
@@ -14881,7 +14881,7 @@
         76
       ],
       "svg": "scores/iesu-auctor-clementiae.svg",
-      "sha256": "d6e92ce26ba409f842936d35d3b97b684370d62a9d12b39a05be54a2d9949e21"
+      "sha256": "c356062b1714b0d5fbdbc5f5d231c25868ee5028ddc535dc455c908f8be24668"
     },
     "te-saeculorum-principem": {
       "hymneChanteId": "te-saeculorum-principem",
@@ -14893,7 +14893,7 @@
         78
       ],
       "svg": "scores/te-saeculorum-principem.svg",
-      "sha256": "213a018a5296a6669d1a85d20e096726ea0addff4cd581d9cfee6cdc365f3dd8"
+      "sha256": "aee384fe7fa40eb7be383419ac06d5f4010493ba3972c80cba1a8197fdd874ed"
     },
     "iesu-rex-admirabilis": {
       "hymneChanteId": "iesu-rex-admirabilis",
@@ -14905,7 +14905,7 @@
         79
       ],
       "svg": "scores/iesu-rex-admirabilis.svg",
-      "sha256": "8ea5a887d3043986f62cd5640ddcf1f40119985e3540603480749740a5e233d9"
+      "sha256": "8cfb0ae84d7484a7fdb7ce5e06af7276a06c23ba34d0c3d6ea9ffe88f6500e81"
     },
     "aeterna-imago-altissimi": {
       "hymneChanteId": "aeterna-imago-altissimi",
@@ -14917,7 +14917,7 @@
         80
       ],
       "svg": "scores/aeterna-imago-altissimi.svg",
-      "sha256": "fadb76e3e28209369418c71788adc775cdd92ef572d165f491c2270177fded9c"
+      "sha256": "1dbcfbd6006a8f2f214752e9b7515301fbc9da017f54a4ca11e7c18f04d7c171"
     },
     "dies-irae-dies-illa": {
       "hymneChanteId": "dies-irae-dies-illa",
@@ -14936,7 +14936,7 @@
         82
       ],
       "svg": "scores/dies-irae-dies-illa.svg",
-      "sha256": "56eeb1d08e991b89d68cc973d87f1a79c139690c120c8cc93d9ba8ddc080658c"
+      "sha256": "1d193139423f86de1c912e6c467d8c6e6f5113f8931d931b2ecc29ee31df08d6"
     },
     "quid-sum-miser-tunc-dicturus": {
       "hymneChanteId": "quid-sum-miser-tunc-dicturus",
@@ -14955,7 +14955,7 @@
         84
       ],
       "svg": "scores/quid-sum-miser-tunc-dicturus.svg",
-      "sha256": "6b017bb6ce56c74cf04920727cec6cab5b72989bf13782c3a49a8fd4cb312995"
+      "sha256": "b26f5759aa192bb3c9ac81625747f75ceb68255394c6ee7f7902db374e56e851"
     },
     "peccatricem-qui-solvisti": {
       "hymneChanteId": "peccatricem-qui-solvisti",
@@ -14973,7 +14973,7 @@
         85
       ],
       "svg": "scores/peccatricem-qui-solvisti.svg",
-      "sha256": "341ad105949ab65934d24836de287a21b978dfaa7d0f2ad355bb90bcb57bda1d"
+      "sha256": "001e99aa91540634f2600b15b7efbf3238e01af8b46c3981e5724708205dff6f"
     },
     "deus-creator-omnium": {
       "hymneChanteId": "deus-creator-omnium",
@@ -14985,7 +14985,7 @@
         87
       ],
       "svg": "scores/deus-creator-omnium.svg",
-      "sha256": "d7fa6704eb55e79874fd2b5142c347633fdbd2c137b988c18f74bc8cb7a093d1"
+      "sha256": "1591b9c82a881a0c3f951c3b853143cb8a88290a2e65c6930ea58edbd7d4b40b"
     },
     "primo-dierum-omnium": {
       "hymneChanteId": "primo-dierum-omnium",
@@ -14997,7 +14997,7 @@
         88
       ],
       "svg": "scores/primo-dierum-omnium.svg",
-      "sha256": "57de726bba2942560940580dc7b9e42add792542cfcc3ba4a803d4d586995e19"
+      "sha256": "48972739ad337b2a0eabdeaeeecdb5d1d3b86222afca5951af4b8a214af91da5"
     },
     "aeterne-rerum-conditor": {
       "hymneChanteId": "aeterne-rerum-conditor",
@@ -15009,7 +15009,7 @@
         90
       ],
       "svg": "scores/aeterne-rerum-conditor.svg",
-      "sha256": "b81c975aec63bf617dfc7a16abd091028269a2f794ad74da0b61a14ac1e44d66"
+      "sha256": "734583aa184ac3eaed8282d16fe60e028a4414a67ff643427247135864062190"
     },
     "nunc-sancte-nobis-spiritus-dimanche": {
       "hymneChanteId": "nunc-sancte-nobis-spiritus",
@@ -15021,7 +15021,7 @@
         91
       ],
       "svg": "scores/nunc-sancte-nobis-spiritus-dimanche.svg",
-      "sha256": "be1c579e38d1ac1122372fd01a4df3755e66099ea43031bf1c33e9eef70e951b"
+      "sha256": "25f7bc286ec5ffdd72c7778227e5c4124a8ba3331971d64cd2914459eadcc02b"
     },
     "nunc-sancte-nobis-spiritus-solennites": {
       "hymneChanteId": "nunc-sancte-nobis-spiritus",
@@ -15033,7 +15033,7 @@
         91
       ],
       "svg": "scores/nunc-sancte-nobis-spiritus-solennites.svg",
-      "sha256": "2d3e80e8db4a1e7a4e6c8c771f6066bd75f13a23c09a3ea4dbf93d03e73ea230"
+      "sha256": "7c2dc7ce7abe2aba0bed29fcac78604559f6e624260204a54c9d3befb09a0c7a"
     },
     "nunc-sancte-nobis-spiritus-fetes": {
       "hymneChanteId": "nunc-sancte-nobis-spiritus",
@@ -15045,7 +15045,7 @@
         92
       ],
       "svg": "scores/nunc-sancte-nobis-spiritus-fetes.svg",
-      "sha256": "410d8156dd7898e52df53fcf1efe1edae2739425c4a719b7434b6f7ae5454450"
+      "sha256": "e6081da3ca9b7e0b4b80a9d94ee9fda78ffb2b50233c4cec4784ba87b8aa9f69"
     },
     "nunc-sancte-nobis-spiritus-memoires": {
       "hymneChanteId": "nunc-sancte-nobis-spiritus",
@@ -15057,7 +15057,7 @@
         92
       ],
       "svg": "scores/nunc-sancte-nobis-spiritus-memoires.svg",
-      "sha256": "ffb66a5f67af0ca8b64cf7177eea09e89178747a33a6a90394c3b2cd79f548be"
+      "sha256": "ed0ef85397123431152f7fe1124662b2222ce1007d346888f77d3a966f7dfb2b"
     },
     "nunc-sancte-nobis-spiritus-semaine": {
       "hymneChanteId": "nunc-sancte-nobis-spiritus",
@@ -15069,7 +15069,7 @@
         92
       ],
       "svg": "scores/nunc-sancte-nobis-spiritus-semaine.svg",
-      "sha256": "586da125ac7c851b2bcc218ab0a1f7d61ef8d1fee2cdd46577869f67df250461"
+      "sha256": "b153888d238d51c95852067013af2e8aa6e3f21db43d7a127500ba93ce0578f8"
     },
     "lucis-creator-optime": {
       "hymneChanteId": "lucis-creator-optime",
@@ -15081,7 +15081,7 @@
         94
       ],
       "svg": "scores/lucis-creator-optime.svg",
-      "sha256": "5a83d670520264b96eedd6df50903b5d5a522e40b2214df70657196080d364de"
+      "sha256": "43d9d0ce1c2565fedce0ae6aa306a8dc69c26d518c8710244c8a2b3e0e7f396e"
     },
     "splendor-paternae-gloriae": {
       "hymneChanteId": "splendor-paternae-gloriae",
@@ -15093,7 +15093,7 @@
         96
       ],
       "svg": "scores/splendor-paternae-gloriae.svg",
-      "sha256": "e2d9cf198622dc1198c439f98ab7f44e4019b37654918f103624a7d98e01fc63"
+      "sha256": "b2e5c54019ac6078386e5b5c6358cb6ca021d4ab3ad8e2e81d395e86d0f5fd54"
     },
     "immense-caeli-conditor": {
       "hymneChanteId": "immense-caeli-conditor",
@@ -15105,7 +15105,7 @@
         98
       ],
       "svg": "scores/immense-caeli-conditor.svg",
-      "sha256": "7a6cefda9293f674e753be4e7b8bd1ed040074a40b23360730ff9c46f9d8dbe7"
+      "sha256": "6448ffd426f860a695996580dab12a474d0fa9dd11bb43f7917266adfb29a623"
     },
     "rerum-deus-fons-omnium": {
       "hymneChanteId": "rerum-deus-fons-omnium",
@@ -15117,7 +15117,7 @@
         114
       ],
       "svg": "scores/rerum-deus-fons-omnium.svg",
-      "sha256": "1586cae3f567bfd09d39ceeedd1ae534b078d8e2cc95993b3cb29548e717b93f"
+      "sha256": "7c8cbaa33f58c9b79f483a76380cb8fb22d83eb91bf1f8ed6f23913b6a5aef25"
     },
     "mediae-noctis-tempus-est": {
       "hymneChanteId": "mediae-noctis-tempus-est",
@@ -15129,7 +15129,7 @@
         115
       ],
       "svg": "scores/mediae-noctis-tempus-est.svg",
-      "sha256": "9683a311798cc8a58ff52787dc73181da422a91d653a01e64627b0254d37f8be"
+      "sha256": "c0f7c51163896b4e5c06cac2b6cd2b26e342b53ea765d9041bc3684e732024d2"
     },
     "salve-dies-dierum-gloria": {
       "hymneChanteId": "salve-dies-dierum-gloria",
@@ -15162,7 +15162,7 @@
         118
       ],
       "svg": "scores/ecce-iam-noctis-tenuatur-umbra.svg",
-      "sha256": "a1621f95001eca88f2911625eaecf34d9defb5d5888232fc45817e2288ede604"
+      "sha256": "b9b38f3014b605640033e68ba6b148095aae65ea2ca6efd0c9017b488e42dc73"
     },
     "o-lux-beata-trinitas": {
       "hymneChanteId": "o-lux-beata-trinitas",
@@ -15174,7 +15174,7 @@
         121
       ],
       "svg": "scores/o-lux-beata-trinitas.svg",
-      "sha256": "21cca8c952a32f6c91a5be5a94cf0c029704017a85e3e38fa84bb9693d1d80de"
+      "sha256": "8df063586b49915e028f555eef8865314cbd909f212b12dabf6f5a3cb3eeab63"
     },
     "lucis-largitor-splendide": {
       "hymneChanteId": "lucis-largitor-splendide",
@@ -15186,7 +15186,7 @@
         123
       ],
       "svg": "scores/lucis-largitor-splendide.svg",
-      "sha256": "7d49aae01cc29cb01bad70a75044945782e7a4fd4c4b8f14a581af0a3006b5d0"
+      "sha256": "e566ed2d248d85e95e4e3a81350d161d71c5a58cc97a774f9fca15e18f4e35cb"
     },
     "luminis-fons-lux-et-origo-lucis": {
       "hymneChanteId": "luminis-fons-lux-et-origo",
@@ -15198,7 +15198,7 @@
         124
       ],
       "svg": "scores/luminis-fons-lux-et-origo-lucis.svg",
-      "sha256": "e543a35c7dc489f0913dd7fafba9c3d9212c3e6f341baeef0ca9049a8e0493af"
+      "sha256": "91399c7ad6d5001f7df157713c68d0a9d695283b6fdaa8a5a4b47a3630c86212"
     },
     "sator-princepsque-temporum": {
       "hymneChanteId": "sator-princepsque-temporum",
@@ -15210,7 +15210,7 @@
         128
       ],
       "svg": "scores/sator-princepsque-temporum.svg",
-      "sha256": "9fdcef39e17f8d3e238bd8e64c24813e678a7f5edf95e18d69e27cad144be2db"
+      "sha256": "7555ea9c11ae6c2028983488fdc01a4e8e1af1e9f7ad845f0f5c09bd1b19ed49"
     },
     "galli-cantu-mediante": {
       "hymneChanteId": "galli-cantu-mediante",
@@ -15222,7 +15222,7 @@
         136
       ],
       "svg": "scores/galli-cantu-mediante.svg",
-      "sha256": "3abd10807de3618709e0662ff8f1f475badb27e0d03e0bdbbae4eb6ce3f5e7c1"
+      "sha256": "88524ef27326dcf9b66efa42db178b5247be324c805cb2e4c96404b4051b0cdc"
     },
     "te-lucis-ante-terminum-dimanche": {
       "hymneChanteId": "te-lucis-ante-terminum",
@@ -15234,7 +15234,7 @@
         142
       ],
       "svg": "scores/te-lucis-ante-terminum-dimanche.svg",
-      "sha256": "fe2edaa229f68f7bc77d7f7b8b616df196bcd5a32aad3746b436d05cc8603b13"
+      "sha256": "049da9539100c134bb0d3260bd6672329e1d831fc5ca05a4d25039b458dbcfef"
     },
     "te-lucis-ante-terminum-solennites": {
       "hymneChanteId": "te-lucis-ante-terminum",
@@ -15246,7 +15246,7 @@
         142
       ],
       "svg": "scores/te-lucis-ante-terminum-solennites.svg",
-      "sha256": "5c068845a942de78c6d540a5c74df20ba742b5997399f163b2080958fd9deef8"
+      "sha256": "96eb36e9e48d07b9df7167274f8f3b6d05b1c690213a73f7c2a044d8e3b90e1e"
     },
     "te-lucis-ante-terminum-fetes": {
       "hymneChanteId": "te-lucis-ante-terminum",
@@ -15258,7 +15258,7 @@
         142
       ],
       "svg": "scores/te-lucis-ante-terminum-fetes.svg",
-      "sha256": "b7a2a1d6e1214450104d7841378cc5bba5579b8f46939ced06f95853f362cf1f"
+      "sha256": "d98c222f900041ee73b984fbfc77103025b72d67d6a6b0446010bde4f0be279e"
     },
     "te-lucis-ante-terminum-memoires": {
       "hymneChanteId": "te-lucis-ante-terminum",
@@ -15270,7 +15270,7 @@
         143
       ],
       "svg": "scores/te-lucis-ante-terminum-memoires.svg",
-      "sha256": "0fd29a1da0144d7f5df317aae44e9f5c03a7d46017889fc43d5910df61b5a051"
+      "sha256": "57d9efc6d26bb26f9630fc8e5c3512a1803cc1f6650fc5b71c803eb82f690cc0"
     },
     "te-lucis-ante-terminum-semaine": {
       "hymneChanteId": "te-lucis-ante-terminum",
@@ -15282,7 +15282,7 @@
         143
       ],
       "svg": "scores/te-lucis-ante-terminum-semaine.svg",
-      "sha256": "59a8c8c2cc128d56396f72eb33b2ea30308570aad054933d5f012fb66e410a5f"
+      "sha256": "6a60db7ef40cbe24547fdfc94129a67042188761ffe47b08149b9fb5b388f38b"
     }
   },
   "modelesPhotos": {
@@ -15294,7 +15294,7 @@
         256
       ],
       "svg": "scores/quem-terra-pontus-aethera.svg",
-      "sha256": "8eba517e86763a9086a1e8d1ba3aef28c65ec9de0d6941072554369aaebc5eb2",
+      "sha256": "e2df486c610b4cbc3bd74464f888a9ab1e115d7edc8490948045f8a371ee6d2b",
       "statut": "premiere_strophe_du_modele_collationnee_sur_photo",
       "source": "Hymnaire, Abbaye Saint-Pierre de Solesmes, folio 224"
     },
@@ -15305,7 +15305,7 @@
         257
       ],
       "svg": "scores/o-gloriosa-domina.svg",
-      "sha256": "2189b33fa9c66e853d63193e59b902f240ad72583292db6f49b51430800a39a3",
+      "sha256": "2d71e765b97f2f70b8d4223daf4dcdea81d7de0f8f9129250c47daa523d9e1f8",
       "statut": "premiere_strophe_du_modele_collationnee_sur_photo",
       "source": "Hymnaire, Abbaye Saint-Pierre de Solesmes, folio 225"
     }
