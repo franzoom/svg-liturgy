@@ -9,10 +9,15 @@ Avant diffusion : convenir d’une révision commune du moteur (l’app suit act
 
 ## Lecture et taille
 
-Le dernier correctif Flutter regroupe lecture et suivi de la première strophe ;
+Le correctif Flutter 0007 regroupe lecture et suivi de la première strophe ;
 aucun changement de sélection liturgique. Le suivi ajoute des repères aux
 pistes MIDI mutualisées, pas une piste sonore par partition. Il doit être
 essayé sur appareil avant activation publique.
+
+La première mise en forme des hymnes avait été faite de mémoire. Le
+correctif 0008 l’aligne sur le rendu de Conditor et Te lucis : une strophe
+latine suivie de sa traduction en italique et en retrait. Il réutilise
+le zoom et la typographie de l’app sans modifier le corpus ni l’écoute.
 
 Après la copie du moteur et **avant le build**, on peut produire les SVG
 allégés dans un répertoire neuf (sources originales conservées) :

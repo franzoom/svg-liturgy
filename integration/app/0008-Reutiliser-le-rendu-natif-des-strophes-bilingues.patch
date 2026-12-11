@@ -1,0 +1,159 @@
+From dddbbf03c9e3106f95c6f49cca7e9d7a3b129573 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Fri, 11 Dec 2026 23:41:44 +0100
+Subject: [PATCH] =?UTF-8?q?R=C3=A9utiliser=20le=20rendu=20natif=20des=20st?=
+ =?UTF-8?q?rophes=20bilingues?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ .../hymnaire_office_panel.dart                | 49 ++++++++---------
+ test/widgets/hymnaire_office_panel_test.dart  | 54 +++++++++++++++++++
+ 2 files changed, 79 insertions(+), 24 deletions(-)
+
+diff --git a/lib/widgets/offline_liturgy_common_widgets/hymnaire_office_panel.dart b/lib/widgets/offline_liturgy_common_widgets/hymnaire_office_panel.dart
+index 4e3a4ac..1da96dd 100644
+--- a/lib/widgets/offline_liturgy_common_widgets/hymnaire_office_panel.dart
++++ b/lib/widgets/offline_liturgy_common_widgets/hymnaire_office_panel.dart
+@@ -7,6 +7,8 @@ import 'package:provider/provider.dart';
+ import 'package:aelf_flutter/states/currentZoomState.dart';
+ import 'package:aelf_flutter/states/featureFlagsState.dart';
+ import 'package:aelf_flutter/widgets/offline_liturgy_common_widgets/language_toggle_pill.dart';
++import 'package:aelf_flutter/widgets/offline_liturgy_common_widgets/office_common_widgets.dart'
++    show HymnContentDisplay;
+ import 'package:aelf_flutter/utils/flutter_data_loader.dart';
+ import 'package:aelf_flutter/utils/hymnaire_playback.dart';
+ import 'package:aelf_flutter/utils/hymnaire_follow.dart';
+@@ -452,36 +454,35 @@ class _HymnaireReadingState extends State<_HymnaireReading> {
+             ),
+           if (latin && item.score == null)
+             const Text('Pas de partition associée à cette occurrence.'),
+-          for (final (i, strophe) in item.strophes.indexed)
+-            Padding(
+-              padding: const EdgeInsets.only(bottom: 12),
+-              child: Column(
+-                crossAxisAlignment: CrossAxisAlignment.stretch,
+-                children: [
+-                  if (latin)
+-                    Text.rich(
+-                      privateHymnLatinSpan(strophe),
+-                      textAlign: TextAlign.left,
+-                    ),
+-                  if (french && item.french[i] != null)
+-                    Text(
+-                      item.french[i]!.join('\n'),
+-                      textAlign: latin ? TextAlign.right : TextAlign.left,
+-                      style: TextStyle(
+-                        fontStyle: latin ? FontStyle.italic : FontStyle.normal,
+-                      ),
+-                    ),
+-                  if (french && item.french[i] == null)
+-                    const Text('Traduction de cette strophe indisponible.'),
+-                ],
+-              ),
+-            ),
++          HymnContentDisplay(
++            content: [
++              for (final (i, strophe) in item.strophes.indexed)
++                [
++                  if (latin) _latinHymnMarkup(strophe),
++                  if (french)
++                    if (item.french[i] case final verses?)
++                      for (final verse in verses) latin ? '>%$verse%' : verse
++                    else
++                      'Traduction de cette strophe indisponible.',
++                ].join('\n'),
++            ].join('\n\n'),
++          ),
+         ],
+       ),
+     );
+   }
+ }
+ 
++/// Reuse the validated elision spans, exposing italics to the native renderer.
++String _latinHymnMarkup(Map strophe) => privateHymnLatinSpan(strophe).children!
++    .whereType<TextSpan>()
++    .map(
++      (span) => span.style?.fontStyle == FontStyle.italic
++          ? '%${span.text}%'
++          : span.text,
++    )
++    .join();
++
+ /// Uses the same instrument and play/stop control as the psalm tones.
+ class _FirstStrophePlayback extends StatelessWidget {
+   const _FirstStrophePlayback({
+diff --git a/test/widgets/hymnaire_office_panel_test.dart b/test/widgets/hymnaire_office_panel_test.dart
+index 7951e40..ec92de6 100644
+--- a/test/widgets/hymnaire_office_panel_test.dart
++++ b/test/widgets/hymnaire_office_panel_test.dart
+@@ -1,3 +1,4 @@
++import 'package:aelf_flutter/parsers/yaml_text_parser.dart';
+ import 'package:aelf_flutter/states/featureFlagsState.dart';
+ import 'package:aelf_flutter/utils/settings.dart';
+ import 'package:aelf_flutter/states/currentZoomState.dart';
+@@ -236,6 +237,59 @@ void main() {
+     expect(tester.takeException(), isNull);
+   });
+ 
++  testWidgets('uses the native stanza layout for Advent and Compline', (
++    tester,
++  ) async {
++    tester.view.physicalSize = const Size(393, 844);
++    tester.view.devicePixelRatio = 1;
++    addTearDown(tester.view.resetPhysicalSize);
++    addTearDown(tester.view.resetDevicePixelRatio);
++    await _loadRealCorpus(tester);
++    for (final (office, definition) in [
++      ('vespers2', _def(DateTime(2026, 12, 10), 'advent_2_4', 'advent', 13)),
++      ('compline', _def(DateTime(2026, 2, 12), 'ot_5_4', 'ot', 13)),
++    ]) {
++      await tester.pumpWidget(_app(office: office, definition: definition));
++      await _loaded(tester);
++      await _cycle(tester);
++      final renderer = find.descendant(
++        of: find.byType(HymnContentDisplay),
++        matching: find.byType(YamlTextWidget),
++      );
++      YamlTextWidget readText() => tester.widget<YamlTextWidget>(renderer);
++      final latin = readText().paragraphs.first.lines;
++      expect(latin.length, 4);
++      expect(latin.every((line) => line.indentLevel == 0), isTrue);
++      String text(YamlTextLine line) =>
++          line.segments.map((segment) => segment.text).join();
++
++      await tester.tap(find.widgetWithText(ChoiceChip, 'Bilingue'));
++      await tester.pumpAndSettle();
++      final display = readText();
++      final first = display.paragraphs.first.lines;
++      expect(display.paragraphs.length, greaterThan(1));
++      expect(first.take(4).map(text), latin.map(text));
++      expect(first.skip(4).length, greaterThan(0));
++      for (final line in first.skip(4)) {
++        expect(line.indentLevel, 1);
++        expect(line.segments.every((segment) => segment.isItalic), isTrue);
++      }
++      expect(display.textAlign, TextAlign.left);
++      expect(display.textStyle?.fontSize, 16);
++
++      await tester.tap(find.widgetWithText(ChoiceChip, 'Français'));
++      await tester.pumpAndSettle();
++      final french = readText().paragraphs.first.lines;
++      expect(french.map(text), first.skip(4).map(text));
++      expect(french.every((line) => line.indentLevel == 0), isTrue);
++      expect(
++        french.expand((line) => line.segments).any((s) => s.isItalic),
++        isFalse,
++      );
++      expect(tester.takeException(), isNull);
++    }
++  }, skip: !privateHymnPilotBuild);
++
+   testWidgets(
+     'changes the actual Compline tone when the resolved rank changes',
+     (tester) async {
+-- 
+2.56.1
+
