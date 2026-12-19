@@ -15310,7 +15310,7 @@
       "source": "Hymnaire, Abbaye Saint-Pierre de Solesmes, folio 225"
     }
   },
-  "conventionElisions": "Positions [debut, fin[ en caractères Unicode dans le vers latin, compté à partir de 1. N’italiquer que les lettres indiquées.",
+  "conventionElisions": "Positions [début, fin[ en caractères Unicode dans le vers latin, comptées à partir de 1. N’italiquer que les lettres indiquées.",
   "partitionsAdaptees": {
     "ad-preces-nostras-deitatis-sur-luminis-fons-lux-et-origo-lucis": {
       "hymneChanteId": "ad-preces-nostras-deitatis",
